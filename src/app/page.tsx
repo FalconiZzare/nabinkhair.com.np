@@ -1,6 +1,6 @@
 import { ContactCTA } from "@/components/landing/contact-cta";
 import { FeaturedProjects } from "@/components/landing/featured-projects";
-import { GitGraphUI } from "@/components/landing/gitGraph";
+// import { GitGraphUI } from "@/components/landing/gitGraph";
 import { Hero } from "@/components/landing/hero";
 import LatestBlogs from "@/components/landing/latest-blogs";
 import { SkillsOverview } from "@/components/landing/skills-overview";
@@ -47,7 +47,7 @@ export default function Home() {
             <div className="w-10 h-px bg-zinc-300 dark:bg-zinc-700"></div>
           </div>
           
-          <GitGraphUI />
+          {/*<GitGraphUI />*/}
           
           {/* Section divider */}
           <div className="relative flex items-center justify-center py-4">
